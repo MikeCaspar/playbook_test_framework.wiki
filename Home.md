@@ -2,7 +2,9 @@ Welcome to the playbook_test_framework wiki!
 
 # Details on design and usage coming soon!
 
-These DOCS are a Work in progress and are far from ready.
+These DOCS are a Work in progress.
+
+The role on galaxy... [https://galaxy.ansible.com/MikeCaspar/playbook_test_framework/](https://galaxy.ansible.com/MikeCaspar/playbook_test_framework/)
 
 The original slides for the test/maintain loop can be read about [here](http://www.slideshare.net/MikeCaspar/testing-for-infrastructure-as-code-for-ansiblefest-2016-64540514).
 
@@ -35,10 +37,20 @@ A fail-fast approach was initially used. This did not work well for parallel cre
 To simulate other testing frameworks, all failed tests will appear via messages as "TEST FAILED:" or "TEST PASSED:" followed by some text.
 
 
+# A sample _test playbook
+`
+
+- hosts: servers
+
+  roles:
+     - { role: MikeCaspar.testForTimezone, timezoneCity:"America/Toronto" }
+     - { role: MikeCaspar.testForFolder, path:"/etc" , expected: present}
+
+`
+
 # The test/maintain loop
 
 ![https://raw.githubusercontent.com/wiki/MikeCaspar/playbook_test_framework/images/TestMaintainLoop.png](https://raw.githubusercontent.com/wiki/MikeCaspar/playbook_test_framework/images/TestMaintainLoop.png)
  
   
-
 
