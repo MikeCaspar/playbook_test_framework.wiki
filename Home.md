@@ -33,10 +33,8 @@ if it is not provided. Setting to true will enable debug.
  
 - A fail-fast approach to testing is applied. Therefore, upon the first error or failed test, the test will fail.
 
-# A sample playbook
+# A sample _test playbook
 `
-
-# application1_proxy_yyz_test.yml
 
 - hosts: servers
 
