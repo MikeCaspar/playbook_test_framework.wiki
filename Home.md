@@ -4,6 +4,8 @@ Welcome to the playbook_test_framework wiki!
 
 These DOCS are a Work in progress.
 
+The role on galaxy... [https://galaxy.ansible.com/MikeCaspar/playbook_test_framework/](https://galaxy.ansible.com/MikeCaspar/playbook_test_framework/)
+
 The original slides for the test/maintain loop can be read about [here](http://www.slideshare.net/MikeCaspar/testing-for-infrastructure-as-code-for-ansiblefest-2016-64540514).
 
 Tests during this part of the loop are created via a _test.yml file that can be separately executed from _maintain playbooks.
