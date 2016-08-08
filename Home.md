@@ -33,8 +33,8 @@ The intent is to allow teams working on infrastructure to use existing ansible y
 
 if it is not provided. Setting to true will enable debug.
  
-A fail-fast approach was initially used. This did not work well for parallel creation of tests (or creation of tests in advance.
-To simulate other testing frameworks, all failed tests will appear via messages as "TEST FAILED:" or "TEST PASSED:" followed by some text.
+- A fail-fast approach was initially used. This did not work well for parallel creation of tests (or creation of tests in advance.
+- To simulate other testing frameworks, all failed tests will appear via messages as "TEST FAILED:" or "TEST PASSED:" followed by some text.
 
 
 # A sample _test playbook
