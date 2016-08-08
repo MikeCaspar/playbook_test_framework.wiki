@@ -33,10 +33,20 @@ if it is not provided. Setting to true will enable debug.
  
 - A fail-fast approach to testing is applied. Therefore, upon the first error or failed test, the test will fail.
 
+# A sample playbook
+`
+- hosts: servers
+  roles:
+     - { role: MikeCaspar.testForTimezone, timezoneCity:"America/Toronto" }
+     - { role: MikeCaspar.testForFolder, path:"/etc" , expected: present}
+
+`
+
+
+
 # The test/maintain loop
 
 ![https://raw.githubusercontent.com/wiki/MikeCaspar/playbook_test_framework/images/TestMaintainLoop.png](https://raw.githubusercontent.com/wiki/MikeCaspar/playbook_test_framework/images/TestMaintainLoop.png)
  
   
-
 
