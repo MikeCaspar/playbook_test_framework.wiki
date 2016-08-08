@@ -2,7 +2,7 @@ Welcome to the playbook_test_framework wiki!
 
 # Details on design and usage coming soon!
 
-These DOCS are a Work in progress and are far from ready.
+These DOCS are a Work in progress.
 
 The original slides for the test/maintain loop can be read about [here](http://www.slideshare.net/MikeCaspar/testing-for-infrastructure-as-code-for-ansiblefest-2016-64540514).
 
