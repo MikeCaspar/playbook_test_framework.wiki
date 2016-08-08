@@ -23,7 +23,8 @@ The intent is to allow teams working on infrastructure to use existing ansible y
 - Please list mandatory fields for each role.
 
 # Design guidelines
-- test roles are intended to be part of the _test cycle. **They should make no changes to system settings and should be read-only**
+- test roles are intended to be part of the _test cycle.
+- **roles should make no changes to system settings and should be read-only**
 - each role will have default parameter of 
     
     debug: false
