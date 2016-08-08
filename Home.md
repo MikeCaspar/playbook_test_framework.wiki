@@ -35,14 +35,16 @@ if it is not provided. Setting to true will enable debug.
 
 # A sample playbook
 `
+
+# application1_proxy_yyz_test.yml
+
 - hosts: servers
+
   roles:
      - { role: MikeCaspar.testForTimezone, timezoneCity:"America/Toronto" }
      - { role: MikeCaspar.testForFolder, path:"/etc" , expected: present}
 
 `
-
-
 
 # The test/maintain loop
 
