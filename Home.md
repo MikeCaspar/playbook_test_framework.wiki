@@ -1,3 +1,41 @@
 Welcome to the playbook_test_framework wiki!
 
 # Details on design and usage coming soon!
+
+These DOCS are a Work in progress and are far from ready.
+
+The original slides for the test/maintain loop can be read about [here](http://www.slideshare.net/MikeCaspar/testing-for-infrastructure-as-code-for-ansiblefest-2016-64540514).
+
+Tests during this part of the loop are created via a _test.yml file that can be separately executed from _maintain playbooks.
+
+This allows a test first/test parallel type approach with the ability to also use _test.yml as a form of governance check.
+
+To provide samples to those that wish to use this approach, I decided it was a good idea to share pre-defined exmaple roles for those that wish to take this approach and do not want to start from scratch.
+
+The intent is to allow teams working on infrastructure to use existing ansible yaml syntax without having to learn python development.
+
+## quick notes if you are into trying things out already.
+
+- You may use this as an auto-loader for all sub-roles for testing or you can load each role as needed individually.
+- This galaxy test role auto-loader will be controlled as to which versions of sub-modules get loaded. Do what works best for you.
+
+- if you want to add a role, feel free to reach out to me for help until I work out some documentation for how to do this effectively.
+- Please list mandatory fields for each role.
+
+# Design guidelines
+- test roles are intended to be part of the _test cycle. **They should make no changes to system settings and should be read-only**
+- each role will have default parameter of 
+    
+    debug: false
+
+if it is not provided. Setting to true will enable debug.
+ 
+- A fail-fast approach to testing is applied. Therefore, upon the first error or failed test, the test will fail.
+
+# The test/maintain loop
+
+[images/TestMaintainLoop.png](images/TestMaintainLoop.png)
+ 
+  
+
+
