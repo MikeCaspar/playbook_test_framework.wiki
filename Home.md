@@ -34,7 +34,7 @@ if it is not provided. Setting to true will enable debug.
 
 # The test/maintain loop
 
-![images/TestMaintainLoop.png](images/TestMaintainLoop.png)
+![https://raw.githubusercontent.com/wiki/MikeCaspar/playbook_test_framework/images/TestMaintainLoop.png](https://raw.githubusercontent.com/wiki/MikeCaspar/playbook_test_framework/images/TestMaintainLoop.png)
  
   
 
