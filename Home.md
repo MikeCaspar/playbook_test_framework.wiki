@@ -48,7 +48,7 @@ if it is not provided. Setting to true will enable debug.
 
 # Governance and/or acceptance
 
-Alternate files names could be used for the _test cycle. For an explanation read the page [Alternate_Test_File_Names](https://github.com/MikeCaspar/playbook_test_framework/wiki/Alternate_Test_File_Names)
+Alternate files names could be used for the _test cycle including _accept or _govern. For an explanation read the page Alternate_Test_File_Names]https://github.com/MikeCaspar/playbook_test_framework/wiki/Alternate_Test_File_Names)
 
 # The test/maintain loop
 
