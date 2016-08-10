@@ -46,7 +46,9 @@ if it is not provided. Setting to true will enable debug.
      - { role: MikeCaspar.testForTimezone, timezoneCity:"America/Toronto" }
      - { role: MikeCaspar.testForFolder, path:"/etc" , expected: present}
 
-`
+# Governance and/or acceptance
+
+Alternate files names could be used for the _test cycle. For an explanation read the page [Alternate_Test_names](Alternate_Test_Names)
 
 # The test/maintain loop
 
