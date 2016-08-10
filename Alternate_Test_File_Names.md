@@ -1,4 +1,4 @@
-Thanks to the great questions from @relaxdiego (Mark) regarding different approaches and uses for the _test/_maintain approach.
+Thanks to the great questions from @relaxdiego (Mark Maglana) regarding different approaches and uses for the _test/_maintain approach.
 
 The _test_/_maintain approach is a mental model to encourage testing as an integral part of the development process for infrastructure.
 
