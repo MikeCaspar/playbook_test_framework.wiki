@@ -45,6 +45,7 @@ if it is not provided. Setting to true will enable debug.
   roles:
      - { role: MikeCaspar.testForTimezone, timezoneCity:"America/Toronto" }
      - { role: MikeCaspar.testForFolder, path:"/etc" , expected: present}
+     - { role: MikeCaspar.testForPackage, name: "ufw" , expected: present}
 
 # Governance and/or acceptance
 
